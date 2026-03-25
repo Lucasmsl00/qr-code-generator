@@ -9,6 +9,7 @@ async function handler(err, result) {
 
   const isSmall = result.type == 1;
   qr.generate(result.link, { small: isSmall }, (qrcode) => {
+    console.log(chalk.greenBright.bold(`\nOpção escolhida de QR Code: ${result.type}`));
     console.log(chalk.greenBright.bold("QR Code gerado com sucesso\n"));
     console.log(qrcode);
   });

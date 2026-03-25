@@ -8,7 +8,7 @@ const promptSchemaQRCode = [
   {
     name: "type",
     description: chalk.yellow.bold(
-      "Gerar QR Code no (1 - Terminal ou 2 - Normal)"
+      "Gerar QR Code no:\n1 - Terminal\n2 - Normal"
     ),
     pattern: /^[1-2]+$/,
     message: chalk.red.italic("Opção invalida. Escolha apenas entre 1 e 2"),
